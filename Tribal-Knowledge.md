@@ -26,3 +26,9 @@ _Random tips and tricks that might be useful_
     - Merge your changes into `master`.
 
 * Because of Plesk's weirdness, you will need to replace environment variable placeholders with their actual values after every deployment to the live site. The most important ones to fix are in the Big Buzz and Reck appearance request handlers: `httpdocs/big-buzz/request-handler.php` and `httpdocs/reck/request-handler.php`, respectively. Replace `SENDGRID_API_KEY`, `RECK_REQUEST_RECIPIENT`, and `BIG_BUZZ_REQUEST_RECIPIENT` with their proper values (a previous tech chair will have the SendGrid key, while the other two are the emails of their respective request recipients). If you have other environment variables that need to be set for the site to work properly, replace them at this time as well. **DO NOT COMMIT ANY ENVIRONMENT VARIABLE VALUES TO GIT.**
+
+* `familyEvents.php` was once lost to time, but has since been found and is (sparingly) used again. The intended usage of the page was to configure family events (which were previously thought to have disappeared into the aether when the relevant box was checked during event creation). When creating a family event as a family head, you're typically going to want to:
+    - Create the event and make sure the family event checkbox is selected
+    - Navigate to /familyEvents.php.
+    - Pick your event from the dropdown and the family you want to assign it to (probably yours).
+    - Hit "Add" (or "Remove", if you want to remove an existing event-family association).
