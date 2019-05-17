@@ -16,3 +16,13 @@ _Random tips and tricks that might be useful_
 * Using GitHub Desktop abstracts away a significant portion of command-line Git and will be extremely helpful if you are not comfortable using the command line. From experience, one of the app's most underrated benefits is that it allows you to only commit certain parts of the changes you've made to the codebase and discard others easily.
 
 * **NEVER** commit `database_connect.php` and `memberLogin.php` to the main codebase. These files must be individually configured for your system and changing them (and subsequently releasing the changes to the live site) will break the live site.
+
+* **Keep master clean**. The `master` branch should always be 100% working. If you are working on a new feature or page, follow the following flow:
+    - Create a new branch off `master`.
+    - Make your changes.
+    - Commit and push your changes to GitHub.
+    - Create a pull request and have someone look it over (if there are more than two Tech Chairs or if you want an extra set of eyes on something).
+    - Verify that the code on your branch is working on the staging site (http://reckclub.gtorg.gatech.edu).
+    - Merge your changes into `master`.
+
+* Because of Plesk's weirdness, you will need to replace environment variable placeholders with their actual values after every deployment to the live site. The most important ones to fix are in the Big Buzz and Reck appearance request handlers: `httpdocs/big-buzz/request-handler.php` and `httpdocs/reck/request-handler.php`, respectively. Replace `SENDGRID_API_KEY`, `RECK_REQUEST_RECIPIENT`, and `BIG_BUZZ_REQUEST_RECIPIENT` with their proper values (a previous tech chair will have the SendGrid key, while the other two are the emails of their respective request recipients). If you have other environment variables that need to be set for the site to work properly, replace them at this time as well.
