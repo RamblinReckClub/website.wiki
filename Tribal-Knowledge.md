@@ -15,4 +15,4 @@ _Random tips and tricks that might be useful_
 
 * Using GitHub Desktop abstracts away a significant portion of command-line Git and will be extremely helpful if you are not comfortable using the command line. From experience, one of the app's most underrated benefits is that it allows you to only commit certain parts of the changes you've made to the codebase and discard others easily.
 
-* *NEVER* commit `database_connect.php` and `memberLogin.php` to the main codebase. These files must be individually configured for your system and changing them (and subsequently releasing the changes to the live site) will break the live site.
+* **NEVER** commit `database_connect.php` and `memberLogin.php` to the main codebase. These files must be individually configured for your system and changing them (and subsequently releasing the changes to the live site) will break the live site.
