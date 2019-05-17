@@ -8,3 +8,7 @@ _Random tips and tricks that might be useful_
     - Push your changes to GitHub.
     - Log into the VPN (setup instructions [here](https://faq.oit.gatech.edu/content/how-do-i-get-started-campus-vpn)).
     - Release changes like usual through Plesk Web Admin.
+
+* Once set up, PHPStorm's Database tab is extremely useful, primarily allowing you to view and manipulate your local SQL database in PHPStorm's GUI, rather than accessing it through the command line. When developing new features that access the SQL database, you are most likely going to want to test SQL queries and check their responses before using them in live code. You can access the SQL console from the PHPStorm Database tab by right-clicking on a table name, hitting "Jump to Console", and then selecting either "New console" or the default option (the default probably works in most cases). 
+
+* PHPStorm's Run tab is also similarly useful. While developing locally and after starting up the site through PHPStorm's Run button (aka: the green play button in the top right of your window), you can navigate to any page in the site and view every file that's loaded by your browser for that webpage.
