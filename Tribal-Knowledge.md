@@ -12,3 +12,7 @@ _Random tips and tricks that might be useful_
 * Once set up, PHPStorm's Database tab is extremely useful, primarily allowing you to view and manipulate your local SQL database in PHPStorm's GUI, rather than accessing it through the command line. When developing new features that access the SQL database, you are most likely going to want to test SQL queries and check their responses before using them in live code. You can access the SQL console from the PHPStorm Database tab by right-clicking on a table name, hitting "Jump to Console", and then selecting either "New console" or the default option (the default probably works in most cases). 
 
 * PHPStorm's Run tab is also similarly useful. While developing locally and after starting up the site through PHPStorm's Run button (aka: the green play button in the top right of your window), you can navigate to any page in the site and view every file that's loaded by your browser for that webpage.
+
+* Using GitHub Desktop abstracts away a significant portion of command-line Git and will be extremely helpful if you are not comfortable using the command line. From experience, one of the app's most underrated benefits is that it allows you to only commit certain parts of the changes you've made to the codebase and discard others easily.
+
+* *NEVER* commit `database_connect.php` and `memberLogin.php` to the main codebase. These files must be individually configured for your system and changing them (and subsequently releasing the changes to the live site) will break the live site.
