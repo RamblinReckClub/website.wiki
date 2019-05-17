@@ -1,6 +1,6 @@
 _Mac_
 1. Install Github Desktop and PHPStorm (student version)
-2. Install Git from homebrew (if needed)
+2. Install homebrew, then Git from homebrew (if needed)
 3. Install PHP from homebrew (if needed)
 4. Install and open MAMP
 5. Create GitHub account (if needed)
