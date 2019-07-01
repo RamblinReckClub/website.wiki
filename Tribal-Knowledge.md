@@ -32,3 +32,5 @@ _Random tips and tricks that might be useful_
     - Navigate to /familyEvents.php.
     - Pick your event from the dropdown and the family you want to assign it to (probably yours).
     - Hit "Add" (or "Remove", if you want to remove an existing event-family association).
+
+* **DO NOT** make any changes to /editFamilies.php. That page's CSS essentially runs on black magic and it should be preserved in a working state.
