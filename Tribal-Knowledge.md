@@ -35,4 +35,4 @@ _Random tips and tricks that might be useful_
 
 * **DO NOT** make any changes to /editFamilies.php. That page's CSS essentially runs on black magic and it should be preserved in a working state.
 
-* To update the remote copy of the reckhistory site, make and commit your changes on the [`reckhistory`](https://github.com/RamblinReckClub/reckhistory) repo. After running `jekyll serve`, copy all files from the generated `_site` folder from that project over into the `reckhistory` folder in this one. If you're asked if you want to overwrite anything, hit `Yes` or `Accept` or whatever. This manual process can probably be automated with a shell script if you're feeling adventurous. 
+* To update the remote copy of the Reck history site, make and commit your changes on the [`reckhistory`](https://github.com/RamblinReckClub/reckhistory) repo. After running `jekyll serve`, copy all files from the generated `_site` folder from that project over into the `reckhistory` folder in this one. If you're asked if you want to overwrite anything, hit `Yes` or `Accept` or whatever. This manual process can probably be automated with a shell script if you're feeling adventurous. 
