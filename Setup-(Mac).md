@@ -30,7 +30,7 @@ _Mac_
     - Edit this Run Configuration as follows:
         - Set the name to "deploy" (for sake of uniformity).
         - Verify that the document root is where this repo is located on your computer.
-        - Ask the previous tech chair for the site's environment variables. Input these into the Environment Variables field, making sure to change any emails to your own.
+        - Ask the previous tech chair for the site's environment variables. Input these into the Environment Variables field, making sure to change any emails to your own. 
         - Take note of the host and the port (you'll navigate to the address they create to view the site).
     - Once done editing, click "Apply" to save your changes, then "OK" to close the window.
 
