@@ -76,5 +76,5 @@
         - Re-launch the site by using the green play button next to "deploy" in the top right of your PHPStorm window.
         - The steps above should make it so that you are redirected after logging in. However, it just might not, keeping you stuck on "memberLogin". In this case, change the URL to "points.php" to see if everything actually works. 
 
-11. Be prepared that there could be warning messages all over your screen. The reason is that newer versions of PHP prefer you to put single quotes around your variables names. The site is written without these single quotes. If you read the error messages carefully, you can see these are just warnings that can be ignores easily. 
+11. Be prepared that there could be warning messages all over your screen. The reason is that newer versions of PHP prefer you to put single quotes around your variables names. The site is written without these single quotes. If you read the error messages carefully, you can see these are just warnings that can be ignored easily. 
 
