@@ -51,7 +51,7 @@
     - In PHPStorm:
         - Open the "Database" tab from the right side of your window (it should be minimized by default).
         - Click the "+" button, select "Data Source", and then select "MySQL" in the dropdown.
-        - Set this data source's name as "@localhost" and verify that the host set for it is `localhost` and the port provided matches the port that MAMP is running on. (You can check MAMP's ports by opening MAMP, clicking on "MAMP" in the top left of your screen, clicking "Preferences", clicking the "Ports" tab in the resulting window, and finding the "MySQL Port" field.)
+        - Set this data source's name as "@localhost" and verify that the host set for it is `localhost` and the port provided matches the port that MAMP is running on. (You can check MAMP's ports by opening MAMP, clicking on "WAMP" in the top left of your screen, clicking "Preferences", clicking the "Ports" tab in the resulting window, and finding the "MySQL Port" field.)
         - Set the "User" and "Password" fields to "root" (this is the default configuration for MySQL).
         - Verify that the URL reads something like `jdbc:mysql://[host]:[port]`. Test the connection. If it doesn't work, check if WAMP is running and verify your ports again.
              - If you cannot connect, there could be a few issues. First, check that WAMP is running and the ports are correct. 
